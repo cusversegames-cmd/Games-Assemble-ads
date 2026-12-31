@@ -1,2 +1,2 @@
 # Games-Assemble-ads
-https://github.com/cusversegames-cmd/Games-Assemble-ads/blob/main/app-ads.txt
+https://cusversegames-cmd.github.io/app-ads.txt
